@@ -17,3 +17,5 @@
 |Intel Core i7-2620M CPU 2.70GHz (Sandy Bridge)  |656.3 ms   |12.97 ms  |19.02 ms  |753.7 ms    |14.82 ms     |24.76 ms      |
 |Intel Core i5-7600 CPU 3.50GHz (Kaby Lake)      |518.1 ms   |7.202 ms  |6.736 ms  |485.5 ms    |4.478 ms     |4.188 ms      |
 |Intel Core i5-6267U CPU 2.90GHz (Skylake)       |613.1 ms   |11.202 ms |9.355 ms  |583.4 ms    |4.819 ms     |4.272 ms      |
+|AMD A10-6800K APU with Radeon(tm) HD Graphics   |649.8 ms   |7.699 ms  |7.201 ms  |757.8 ms    |4.831 ms     |4.282 ms      |
+|Intel Core i5-4300U CPU 1.90GHz (Haswell)       |797.0 ms   |3.848 ms  |3.411 ms  |530.3 ms    |8.810 ms     |7.357 ms      |
